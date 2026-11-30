@@ -3,7 +3,7 @@ about:
   depiction: twins/moorea-idea.jpg
   label: Moorea IDEA (Island Digital Ecosystem Avatar)
   description: >-
-    A sustainability simulator of the island of Moorea, French Polynesia, and
+    A planned sustainability simulator of the island of Moorea, French Polynesia, and
     its lagoon, led by the IDEA Consortium from the University of California's
     Gump South Pacific Research Station.
   tags:

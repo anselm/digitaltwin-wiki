@@ -31,6 +31,16 @@ domains:
 relations:
   - predicate: cites
     target: twins/biodt
+evidence:
+  verdict: 'announced'
+  kind: 'A European project in its first year (2026 to 2028). It has a website, four described pilot sites and two concept papers.'
+  runs: 'no: there is nothing to open beyond the website. Its deliverables page reads "No public deliverables yet."'
+  method: 'partly: a methodology page and a concept preprint describe what is intended.'
+  code: 'no: no repository is linked.'
+  data: 'no: none is offered.'
+  used: 'no: it is too early. The site describes future use.'
+  checked: '2026-11-30'
+  note: 'The entry says no project website or paper was found. There is now a site at terratwin.eu, which names a pilot in each of Greece, Spain, Ireland and Belgium.'
 provenance:
   origin: agent
   sources:

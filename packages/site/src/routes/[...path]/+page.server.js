@@ -67,12 +67,12 @@ function headOf(e, id, view) {
 }
 // What was checked about an entry's claim to exist (devlog/20261015-principles.md, "Real examples"): five questions, each
 // answered yes, partly, no or unknown with a sentence, and a verdict. Shown on the page under its openness.
-const VERDICTS = { inspectable: 'Can be seen or run, and its code or data can be had', 'running-closed': 'Runs, but its code and data are not public', announced: 'Described by its makers; nothing found that a reader can open', ended: 'Existed and is no longer available', undetermined: 'Could not be determined' }
+const VERDICTS = { inspectable: 'Can be seen or run, and its code or data can be had', 'running-closed': 'Runs, but its code and data are not public', 'code-only': 'Nothing runs in public, but its code can be read', announced: 'Described by its makers; nothing found that a reader can open', ended: 'Existed and is no longer available', undetermined: 'Could not be determined' }
 const ASKED = [['runs', 'Can it be seen or run?'], ['method', 'Is the method written down?'], ['code', 'Is the code public?'], ['data', 'Is the data public?'], ['used', 'Has a result been used?'], ['independent', 'Is there an independent account?']]
 function evidenceOf(e) {
   const v = e.evidence
   if (!v) return null
-  const rows = ASKED.filter(([k]) => v[k]).map(([k, q]) => { const m = String(v[k]).match(/^(yes|partly|no|unknown)\b[:.,]?\s*(.*)$/is); return { q, answer: m ? m[1].toLowerCase() : '', text: m ? m[2] : String(v[k]) } })
+  const rows = ASKED.filter(([k]) => v[k]).map(([k, q]) => { const m = String(v[k]).match(/^(yes|partly|no|unknown)\b[:.,]?\s*(.*)$/is); return { q, answer: m ? m[1].toLowerCase() : '', text: (m ? m[2] : String(v[k])).replace(/^./, (ch) => ch.toUpperCase()) } })
   return { verdict: VERDICTS[v.verdict] || v.verdict || '', key: v.verdict || '', kind: v.kind || '', rows, checked: day(v.checked), note: v.note || '' }
 }
 const kindLabel = (k) => ({ datasource: 'data source', twin: 'digital twin', video: 'video channel' })[k] || k
@@ -125,7 +125,7 @@ export function load({ params }) {
     base.folders = folders.map((f) => ({ label: f.about.label, url: card(f).url, count: store.descendants(f.id).filter((d) => !d.redirect && !d.section).length }))
     const staged = kids.every((c) => c.guide?.stage !== undefined)
     const mixed = new Set(kids.map((c) => store.kindsOf(c)[0])).size > 1
-    const items = (staged ? [...kids].sort((a, b) => a.guide.stage - b.guide.stage) : kids).map((c) => ({ ...card(c), chips: chips(c), group: c.tool?.group || c.about?.group || folderOf(c) || (mixed ? plural(kindLabel(store.kindsOf(c)[0] || 'entry')).replace(/^./, (ch) => ch.toUpperCase()) : null) }))
+    const items = (staged ? [...kids].sort((a, b) => a.guide.stage - b.guide.stage) : kids).map((c) => ({ ...card(c), chips: chips(c), checked: c.evidence?.verdict ? (VERDICTS[c.evidence.verdict] || c.evidence.verdict).replace(/^./, (ch) => ch.toLowerCase()) : null, group: c.tool?.group || c.about?.group || folderOf(c) || (mixed ? plural(kindLabel(store.kindsOf(c)[0] || 'entry')).replace(/^./, (ch) => ch.toUpperCase()) : null) }))
     // Articles are shelved by standing (article.tier, set from evidence in devlog/20261104-articles-by-standing.md); within a band, newest first.
     // Anything on the shelf that is not an article (a guide) comes first, under its own kind.
     if (kids.some((c) => c.article?.tier)) {

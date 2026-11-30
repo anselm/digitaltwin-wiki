@@ -4,7 +4,7 @@ about:
   description: >-
     A drone-captured 3D model of about four square kilometres of Rancho
     Cordova, California, built by Niantic Spatial for the city and HMCI and
-    already used for traffic simulation.
+    said by its maker to be in use for traffic simulation.
   tags:
     - Rancho Cordova
     - California
@@ -19,7 +19,7 @@ twin:
   tier: 3
   place: 'Rancho Cordova, California, USA'
   scale: city
-  operational: operational
+  operational: 'announced by its maker in one blog post; nothing public to open'
   homepage: 'https://www.nianticspatial.com/blog/rancho-cordova-hmci-city-scale-digital-twin-physical-ai'
 open:
   source: closed

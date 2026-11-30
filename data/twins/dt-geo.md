@@ -32,6 +32,16 @@ domains:
 relations:
   - predicate: cites
     target: twins/destination-earth
+evidence:
+  verdict: 'code-only'
+  kind: 'A European project on simulating earthquakes, volcanoes, tsunamis and landslides that ended on 31 August 2025. It left descriptions of its workflows and their code. No public service runs.'
+  runs: 'no: no viewer or hosted service was found. The workflows are written for supercomputing centres, and the projects own wiki link returns not found.'
+  method: 'partly: workflow descriptions are public. The projects reports sit behind a check that automated reading could not pass.'
+  code: 'yes: 28 public projects on GitLab, last active between August 2024 and October 2025, among them gitlab.com/dtgeo/workflow-management-system/workflow-registry.'
+  data: 'unknown: no download of model output was found.'
+  used: 'no: nothing was found. The home page speaks of a "pre-operational prototype".'
+  checked: '2026-11-30'
+  note: 'The entry describes the project in the present tense and gives no end date.'
 provenance:
   origin: agent
   sources:

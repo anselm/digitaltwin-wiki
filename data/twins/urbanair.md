@@ -38,6 +38,16 @@ domains: [places, climate]
 relations:
   - predicate: cites
     target: twins/destination-earth
+evidence:
+  verdict: 'undetermined'
+  kind: 'A European project (2025 to 2028) on urban air and weather. So far it has published observation datasets and papers; no public tool or platform code was found.'
+  runs: 'unknown: the projects website refused automated reading on the day checked, so no demonstration could be looked for.'
+  method: 'partly: the European Commissions project record describes the approach.'
+  code: 'partly: a data-management repository exists (github.com/z--m-n/urbanair-dm). The projects Zenodo collection has no software records.'
+  data: 'partly: about 20 records on Zenodo carry the grant number, most under CC BY 4.0, with three weather-station records closed.'
+  used: 'unknown: nothing was found. The project is in its second year.'
+  checked: '2026-11-30'
+  note: 'Every statement in the entry that rests on the projects own website could not be rechecked.'
 provenance:
   origin: agent
   sources:

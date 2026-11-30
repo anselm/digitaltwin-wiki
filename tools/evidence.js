@@ -46,6 +46,10 @@ console.log(`  cited     ${String(of('cited').length).padStart(3)}  cites a repo
 console.log(`  unbacked  ${String(of('unbacked').length).padStart(3)}  says open or partly open, and cites no repository`)
 console.log(`  broken    ${String(of('broken').length).padStart(3)}  every repository it cites fails to answer`)
 console.log(`  none      ${String(of('none').length).padStart(3)}  closed, unknown or unstated, and no repository`)
+const verdicts = {}
+for (const e of entries) if (e.evidence?.verdict) verdicts[e.evidence.verdict] = (verdicts[e.evidence.verdict] || 0) + 1
+const audited = entries.filter((e) => e.evidence).length
+console.log(`\nchecked by a reader against the five questions: ${audited} of ${rows.length}` + (audited ? '  (' + Object.entries(verdicts).map(([k, n]) => `${k} ${n}`).join(', ') + ')' : ''))
 const list = flag('--list')
 for (const v of list ? [list] : ['unbacked', 'broken']) {
   console.log(`\n${v}:`)

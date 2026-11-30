@@ -32,6 +32,16 @@ domains:
 relations:
   - predicate: answers
     target: questions/weather-and-climate
+evidence:
+  verdict: 'inspectable'
+  kind: 'A European programme running global weather and climate simulations. Anyone can register on its platform; the simulations data needs an approved application.'
+  runs: 'partly: the platform loads and registration is open. Access to the twins data is by application, open to "public authorities, academia and research and SMEs and start-ups".'
+  method: 'yes: the European Centre for Medium-Range Weather Forecasts publishes a data catalogue and a user guide. The catalogue gives 4.4 km resolution globally for the extremes simulation.'
+  code: 'partly: the tools for retrieving data are public (github.com/ecmwf/polytope, with examples at github.com/destination-earth-digital-twins/polytope-examples). Whether the forecast models own code is public was not looked into.'
+  data: 'partly: retrieval is through an interface with platform credentials, and forecasts are available only for start dates 15 days back. No licence is stated on the pages read.'
+  used: 'yes: the European Unions Emergency Response Coordination Centre used its extreme-weather data in daily maps, first for the flash floods in Nigeria of May 2025, by the account of a European Commission site.'
+  independent: 'no: the account of use is from the funder.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

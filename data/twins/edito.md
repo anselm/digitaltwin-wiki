@@ -31,6 +31,15 @@ open:
     no registration; registered users can publish data, services, processes
     and tutorials to its catalogues and request computing resources.
 domains: [water, ecology, climate]
+evidence:
+  verdict: 'inspectable'
+  kind: 'A running European platform that serves ocean data from Copernicus Marine and EMODnet through an open catalogue and a viewer, with a cloud workspace behind a login and a set of demonstration applications.'
+  runs: 'yes: the viewer, the workspace and several demonstration applications answer. They were not watched rendering.'
+  method: 'partly: a help centre explains the platform. No account of method was found for the individual what-if applications.'
+  code: 'partly: the platforms configuration, service definitions and tutorials are public on the operators GitLab (gitlab.mercator-ocean.fr/pub/edito-infra). Source for the demonstration applications was not found.'
+  data: 'yes: an open catalogue interface answers without a login and listed about 161,000 items; a sample file downloaded. The one collection opened gives no standard licence.'
+  used: 'no: no named decision was found. The community story read describes tools being built.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

@@ -47,6 +47,8 @@ provenance:
       url: 'https://www.stadt-zuerich.ch/geodaten/download/3D_Stadtmodell_Stadt_Zuerich_Jahresendstand_1200'
     - title: 'Geodaten betrachten und beziehen - Stadt Zürich'
       url: 'https://www.stadt-zuerich.ch/geodaten/'
+    - title: '3D-Dachmodell (Open Data Zürich catalogue)'
+      url: 'https://data.stadt-zuerich.ch/dataset/geo_bauten___dachmodell'
   created: '2026-10-18'
   reviewed: '2026-10-18'
   reviewed_by: 'Claude, from the sources listed'
@@ -56,7 +58,7 @@ Zürich's reference 3D geodata are published through the city's geodata portal.[
 
 There are also 3D roof models at LoD2 for 2011, 2013, 2015 and 2018.[^4] LoD2 (level of detail 2) shows buildings as blocks with their roof shapes. Each covers the building envelope and roofs from that year's aerial survey.[^2] A series of historical city models reconstructs the whole municipal area for around 3000 BC, AD 200, 1200, 1500 and 1800.[^3,4] There is also a 3D street-noise profile dataset.[^4]
 
-Every dataset is marked "frei von Nutzungsbeschränkungen" (free of usage restrictions), but no licence is named.[^1,2,3] There is no code to speak of. Downloads come in these formats:[^1,2,3]
+Every dataset is marked "frei von Nutzungsbeschränkungen" (free of usage restrictions), and the city's open data catalogue gives the licence of the roof model as CC0.[^1,2,3,5] There is no code to speak of. Downloads come in these formats:[^1,2,3]
 
 - the roof model, for the whole city or a chosen extent, as ESRI File Geodatabase, GeoPackage or DXF, and as CityGML for the entire city
 - the LoD2 models as GeoPackage or DXF

@@ -18,7 +18,7 @@ twin:
   tier: 2
   place: 'Great Barrier Reef, Australia'
   scale: reef
-  operational: operational
+  operational: 'reconstructions of past conditions continue; daily near-real-time runs ended in January 2024'
   homepage: 'https://www.ereefs.org.au/'
 open:
   source: open
@@ -41,7 +41,6 @@ evidence:
   data: 'yes: model results are served openly under CC BY 4.0.'
   used: 'yes: by the makers account, to set the water quality targets of the Reef 2050 plan and to score the last five Reef Water Quality Report Cards. The government pages that would confirm it refused automated reading.'
   checked: '2026-11-30'
-  note: 'The entrys statement that the site shows current conditions, and its marking as operational, predate this check and need revising.'
 provenance:
   origin: agent
   sources:
@@ -59,6 +58,8 @@ provenance:
       url: 'https://research.csiro.au/ereefs/welcome-to-ereefs/about-ereefs/'
     - title: eReefs data
       url: 'https://research.csiro.au/ereefs/ereefs-data/'
+    - title: 'Marine model results (eReefs open-access datasets)'
+      url: 'https://www.ereefs.org.au/outputs/open-access-datasets/marine-model-results'
   created: '2026-10-18'
   reviewed: '2026-10-18'
   reviewed_by: 'Claude, from the sources listed'
@@ -68,7 +69,7 @@ The partners are the Great Barrier Reef Foundation, CSIRO, the Australian Instit
 
 The models cover the reef from the end of the river catchments and estuaries through the reef lagoon to the open ocean.[^1,5] The suite has hydrodynamic, sediment, wave and biogeochemical models: the hydrodynamic ones compute how water moves, and the biogeochemical ones follow nutrients and living matter in the water.[^4] The main runs are the GBR4 and GBR1 regional models.[^2] RECOM lets a user configure a small local model nested inside the regional results.[^2] The other main line of work is satellite ocean-colour remote sensing: reading what the water holds from its colour as seen from orbit.[^4]
 
-The program has run since 2012, and was funded under the Reef 2050 Long-Term Sustainability Plan and the Reef 2050 Water Quality Improvement Plan.[^1] With the Paddock to Reef and Marine Monitoring programs, it tracks where sediments and nutrients from land-based runoff end up, and its conditions feed programs on bleaching, crown-of-thorns starfish control and reef restoration.[^1] eReefs lists 111 peer-reviewed publications.[^2] The site shows current conditions on the reef, and the modelling team presented at the 2025 Australian Coral Reef Society conference.[^1,4]
+The program has run since 2012, and was funded under the Reef 2050 Long-Term Sustainability Plan and the Reef 2050 Water Quality Improvement Plan.[^1] With the Paddock to Reef and Marine Monitoring programs, it tracks where sediments and nutrients from land-based runoff end up, and its conditions feed programs on bleaching, crown-of-thorns starfish control and reef restoration.[^1] eReefs lists 111 peer-reviewed publications.[^2] The project's own data page says the daily near-real-time model runs were stopped, with those datasets ending on 17 January 2024; reconstructions of past conditions are extended from time to time.[^7] The modelling team presented at the 2025 Australian Coral Reef Society conference.[^1,4]
 
 Datasets from eReefs observing and modelling are published under a Creative Commons Attribution 4.0 licence and may be reused in other products.[^2,3] Software is released as open source wherever possible, including the modelling software, CSIRO EMS, and emsarray, a Python library for reading its results.[^2]
 

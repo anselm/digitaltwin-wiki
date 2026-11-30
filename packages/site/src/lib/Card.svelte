@@ -12,6 +12,7 @@
     {#if date && item.updated}<span class="text-xs text-muted tabular ml-auto">{item.updated}</span>{/if}
   </div>
   {#if item.description}<p class="text-muted text-[0.95rem] mt-0.5">{item.description}</p>{/if}
+  {#if item.checked}<p class="text-xs mt-0.5"><span class="text-muted">Checked:</span> {item.checked}</p>{/if}
   {#if item.chips?.length || item.open}
     <p class="mt-1 flex gap-1 flex-wrap items-center">
       {#each item.chips || [] as c}<a href={c.url} class="text-xs text-ink px-1.5 rounded-sm" style="background:{c.colour}55">{c.label}</a>{/each}

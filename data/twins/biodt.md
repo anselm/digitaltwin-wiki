@@ -44,6 +44,16 @@ relations:
     target: twins/destination-earth
   - predicate: cites
     target: twins/dt-geo
+evidence:
+  verdict: 'inspectable'
+  kind: 'A finished European research project whose prototype biodiversity models are published as code and as a shared web application. Each prototype is marked for research only.'
+  runs: 'unknown: the hosted application did not open on the day checked (the connection was reset). The projects pages link to it.'
+  method: 'yes: each prototype has a page describing its model, inputs and resolution, and links a journal paper.'
+  code: 'yes: the application and several prototypes are public, among them github.com/BioDT/biodt-shiny and github.com/BioDT/uc-grassland. The software records on Zenodo state the MIT licence.'
+  data: 'partly: of 90 records in the projects Zenodo collection, one is a dataset of model output, under CC BY 4.0. Most are posters, slides and reports.'
+  used: 'no: the prototype pages say "do not use for decision-making or operational purposes".'
+  checked: '2026-11-30'
+  note: 'The entry says no licence is named for the code and that it is unknown whether outputs are open. Both are now known, as above.'
 provenance:
   origin: agent
   sources:

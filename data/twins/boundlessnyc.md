@@ -40,7 +40,7 @@ evidence:
   used: 'no: no use by anyone other than the author was found.'
   independent: 'no: every source is the authors own page.'
   checked: '2026-11-30'
-  note: 'The entry gives the dataset as 8.9 GB and the version as 0.5.2, both now out of date, and marks the project as operational, which nothing found supports.'
+  note: 'The entry marks the project as operational, which nothing found supports: it operates nothing in the city.'
 provenance:
   origin: agent
   sources:
@@ -91,6 +91,6 @@ The compiled city covers all five boroughs with 1,085,937 buildings in 3,532 nea
 
 The simulation adds a WebGL2 renderer, lane-level traffic, signal-aware pedestrians on a sidewalk graph, a New York vehicle fleet and two rail lines.[^2] Cars follow IDM, a car-following model, with signal phases and turn planning.[^2] Simulated sensors return RGB images, Cityscapes-compatible semantic and instance segmentation, occlusion and 3D pose, and metric depth.[^1,2] Segmentation labels each pixel by object class or by individual object. Turkcan names synthetic data generation, closed-loop scenario simulation and streetscape studies as uses.[^2] Recorded takes export to OpenUSD for Blender and Unreal Engine 5.[^1,2]
 
-Valdrada runs as a simulation server with a TCP API and a Python client modelled on CARLA, an open-source driving simulator.[^1,2] The server comes as a Windows x64 binary or builds from source with npm, and a browser demo runs on Hugging Face.[^2] Code is MIT, documentation CC BY 4.0, and the compiled city ODbL 1.0 because it contains OpenStreetMap data.[^1,2] The full dataset is about 8.9 GB.[^3] Some pedestrian assets carry restrictions on dataset and AI-training use; for those cases the README points to a procedural-pedestrian mode.[^2]
+Valdrada runs as a simulation server with a TCP API and a Python client modelled on CARLA, an open-source driving simulator.[^1,2] The server comes as a Windows x64 binary or builds from source with npm, and a browser demo runs on Hugging Face.[^2] Code is MIT, documentation CC BY 4.0, and the compiled city ODbL 1.0 because it contains OpenStreetMap data.[^1,2] The full dataset is about 12.9 GB by its page on 30 November 2026.[^3] Some pedestrian assets carry restrictions on dataset and AI-training use; for those cases the README points to a procedural-pedestrian mode.[^2]
 
-Turkcan develops and maintains Valdrada.[^1,2] Version 0.5.2 was released in 2026.[^2,3] The repository and Hugging Face dataset were first named "boundless-nyc", and those names now redirect to Valdrada.[^4,5]
+Turkcan develops and maintains Valdrada.[^1,2] The latest tagged version on 30 November 2026 was 0.7.1.[^2,3] The repository and Hugging Face dataset were first named "boundless-nyc", and those names now redirect to Valdrada.[^4,5]

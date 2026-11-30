@@ -6,12 +6,12 @@ One list for the project, kept current. Decisions and reasoning live in
 
 ## Anselm's
 
-- Real examples (2026-11-30): `node tools/evidence.js` finds 23 of 28 twins
-  cite nothing a reader can run or inspect, and 23 engines say they are open
-  without citing the repository. Plan in
-  `devlog/20261130-real-examples-and-evidence.md`. Claude to work through
-  the twins first unless told otherwise; Anselm to rule on any that turn out
-  to be announcements only.
+- Twins audit (2026-11-30, `devlog/20261130-twins-audit.md`): rule on the
+  nine entries described by their makers only (remove, or keep as a labelled
+  list); on whether the five 3D city datasets stay on the Twins shelf; on
+  WANSEC and the Gran Chaco trial; and on the shelf's name. Claude continues
+  with the remaining text corrections and the 23 engines that say open and
+  cite no repository.
 - Observations shelf (draft, 2026-11-27): accept, rename or remove; and
   whether observations should carry structured fields (quantity, baseline,
   period, region, driver) so a model can read them

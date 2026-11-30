@@ -29,6 +29,16 @@ open:
     account and apply to list products, which an Iliad administrator must
     approve before they appear.
 domains: [water, ecology]
+evidence:
+  verdict: 'undetermined'
+  kind: 'A European project of 56 partners that ended on 31 July 2025. It left a catalogue of 113 partner products, some linking to pilot applications that still answer.'
+  runs: 'partly: the catalogue loads, and five partner services linked from it answered. None was operated. Forty of the products have no link at all.'
+  method: 'partly: the European Commissions project record lists an architecture paper and reports, which were not read.'
+  code: 'partly: seven of the 113 products link to a repository, spread across partners (for example github.com/ILIAD-ocean-twin/data_access_api). There is no single code base.'
+  data: 'partly: 26 products are listed as datasets. None was downloaded, and the catalogue states no licence.'
+  used: 'unknown: no named decision was found.'
+  checked: '2026-11-30'
+  note: 'No single verdict fits: the project is over, its catalogue and some pilots remain, and the code is piecemeal. The entry describes the project in the present tense.'
 provenance:
   origin: agent
   sources:

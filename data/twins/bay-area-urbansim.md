@@ -35,6 +35,15 @@ relations:
     target: engines/land-use-and-housing/urbansim
   - predicate: answers
     target: questions/housing-and-land-use
+evidence:
+  verdict: 'code-only'
+  kind: 'A land use forecast that a regional agency runs for itself. Its code is public and its inputs are not.'
+  runs: 'no: for the public. The README says the models inputs are "stored on MTCs servers for internal use".'
+  method: 'yes: a documentation site describes the model and its sub-models. Only its overview was read.'
+  code: 'yes: github.com/BayAreaMetro/bayarea_urbansim exists. Its licence was not read.'
+  data: 'no: the inputs are internal. Whether forecast outputs are published was not looked into.'
+  used: 'unknown: the documentation says its forecasts feed the regional travel model. No named plan or decision was read.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

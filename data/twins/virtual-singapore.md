@@ -20,7 +20,7 @@ twin:
   tier: 2
   place: Singapore
   scale: city-state
-  operational: 'yes'
+  operational: 'unknown; in 2017 it was targeted for government use in 2018, and nothing public was found'
   form: Platform and national project
   homepage: 'https://www.3ds.com/insights/customer-stories/virtual-singapore'
 open:
