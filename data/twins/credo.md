@@ -26,6 +26,17 @@ open:
 domains:
   - energy
   - water
+evidence:
+  verdict: 'running-closed'
+  kind: 'A UK programme modelling how flood and heat failures pass between energy, water and telecoms networks. The 2022 demonstrators code and made-up data are public; the present platform is for infrastructure operators only.'
+  runs: 'no: for the public. A partner describes the present platform as hosted on separate, more tightly secured hardware for operators.'
+  method: 'partly: the 2022 code repositories cite a technical report, which could not be opened on the day checked. The present platform has summary pages only. A partner states that live data "is not currently captured".'
+  code: 'partly: five repositories from the 2022 phase are public under the MIT licence on the University of Cambridges GitLab. No code for the present platform was found.'
+  data: 'partly: only synthetic data is public. Its README says it "should not be interpreted as being representative of real assets".'
+  used: 'no: no named decision was found. The pages say what the project will do.'
+  independent: 'no: the accounts found are by project partners.'
+  checked: '2026-11-30'
+  note: 'No verdict fits exactly. A reader can inspect the 2022 demonstrator as code and synthetic data, and cannot open anything that runs.'
 provenance:
   origin: agent
   sources:

@@ -38,6 +38,17 @@ relations:
     target: engines/transport-and-crowds/aimsun
   - predicate: answers
     target: questions/after-a-closure
+evidence:
+  verdict: 'running-closed'
+  kind: 'A live traffic simulation, on a commercial product, that forecasts congestion up to an hour ahead and triggers pre-approved signal plans at a set of junctions.'
+  runs: 'partly: the authority reports it running in its traffic control centre. There is nothing public to open.'
+  method: 'yes: the authority published a 28-page project report on the architecture, modules and evaluation.'
+  code: 'no: it runs on Aimsun Live, a proprietary product.'
+  data: 'no: one input, the national bus data service, is public. No outputs or evaluation data are published.'
+  used: 'yes: about 600 automated signal-plan deployments between July and September 2025, by the account of the authority and the vendor.'
+  independent: 'no: the accounts found are the authoritys, the vendors and a member councils.'
+  checked: '2026-11-30'
+  note: 'The 13.7 per cent reduction in travel time that the entry reports is not a measurement. The vendor calls it the result of "modelled counterfactuals": the twins own estimate of what would have happened otherwise. The vendor says a later phase will use randomised trials.'
 provenance:
   origin: agent
   sources:

@@ -27,6 +27,17 @@ open:
   api: unknown
   participation: unknown
 domains: [places, mobility]
+evidence:
+  verdict: 'announced'
+  kind: 'A drone 3D capture of part of a California city, announced in one blog post by the company that made it. The traffic simulation said to run on it is shown only in the companys video.'
+  runs: 'no: the post links no viewer or download. Its words "you can watch it run" refer to a video.'
+  method: 'no: the post does not describe how the capture was built or how the traffic simulation works.'
+  code: 'no: none is named.'
+  data: 'no: no dataset or terms of access are published.'
+  used: 'no: uses are given as possibilities. That a partner already runs simulations on it is the companys statement alone.'
+  independent: 'no: a local newspaper item exists but refused automated reading; a trade roundup restates the companys post.'
+  checked: '2026-11-30'
+  note: 'The entrys statements that it is operational and already used for traffic simulation rest on this one post.'
 provenance:
   origin: agent
   sources:

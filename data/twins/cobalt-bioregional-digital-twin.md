@@ -35,6 +35,16 @@ domains:
   - places
   - ecology
   - people
+evidence:
+  verdict: 'announced'
+  kind: 'A plan, described on a funders programme page, for a 3D atlas of the Casco Bay bioregion.'
+  runs: 'no: the story map the page links to, its one public artefact, answers "Item does not exist or is inaccessible".'
+  method: 'no: only a description of the idea was found. It names no simulation, forecast or data pipeline.'
+  code: 'no: none is named.'
+  data: 'no: no download, portal or interface was found.'
+  used: 'no: the only mention of use is an intention in an event sign-up form.'
+  independent: 'no.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

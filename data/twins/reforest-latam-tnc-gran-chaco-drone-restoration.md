@@ -25,6 +25,17 @@ open:
   data: unknown
   api: unknown
   participation: unknown
+evidence:
+  verdict: 'announced'
+  kind: 'A field trial of dropping seed capsules from drones on 13 hectares in Argentina. It is not a model of anything.'
+  runs: 'no: there is nothing to run. The analysis platform the report mentions is not linked.'
+  method: 'partly: the field procedure is described. The analysis used to choose sites is not.'
+  code: 'no: none is named.'
+  data: 'no: no germination or survival figures were found. The report says seeds were "expected to have germinated" about 120 days after the flights.'
+  used: 'partly: the flights are reported as done on a named farm, by The Nature Conservancy alone. No result has followed in public.'
+  independent: 'no: the news items found repeat the Conservancys wording.'
+  checked: '2026-11-30'
+  note: 'The original report in Spanish is dated 26 March 2026, so the entrys "as of August 2026" is the date of a repost. The entry is filed as a twin from the October import; it belongs on another shelf or should be removed.'
 provenance:
   origin: agent
   sources:

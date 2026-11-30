@@ -30,6 +30,17 @@ open:
   api: 'yes'
   participation: unknown
   licence: 'MIT (code); CC BY 4.0 (documentation); ODbL 1.0 (compiled city)'
+evidence:
+  verdict: 'inspectable'
+  kind: 'An open simulator of New York City by one developer, compiled from public records, with rule-based traffic and pedestrians. It has no live feed from the real city and forecasts nothing about it.'
+  runs: 'partly: the browser demonstration answers and a release downloads. It was not watched rendering.'
+  method: 'yes: the documentation and README describe how the city is compiled and the rules that advance the simulation.'
+  code: 'yes: github.com/mkturkcan/valdrada exists, under the MIT licence by its README, with releases to version 0.7.1.'
+  data: 'yes: the compiled city is on Hugging Face under ODbL 1.0, about 12.9 GB by its page. It was not downloaded.'
+  used: 'no: no use by anyone other than the author was found.'
+  independent: 'no: every source is the authors own page.'
+  checked: '2026-11-30'
+  note: 'The entry gives the dataset as 8.9 GB and the version as 0.5.2, both now out of date, and marks the project as operational, which nothing found supports.'
 provenance:
   origin: agent
   sources:

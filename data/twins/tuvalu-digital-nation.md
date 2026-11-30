@@ -34,6 +34,17 @@ domains:
 relations:
   - predicate: about
     target: scenarios/tuvalu-and-rising-seas
+evidence:
+  verdict: 'announced'
+  kind: 'A government campaign about statehood, together with aerial and street-level captures of the islands and analysis described by the firms involved.'
+  runs: 'no: the campaign site has a video and a petition and no viewer of the model.'
+  method: 'partly: a trade article by a camera vendors marketer describes the capture and processing. No technical documentation was found.'
+  code: 'no: none is named.'
+  data: 'no: no public download was found. The imagery is described as government-owned with a copy in a data trust.'
+  used: 'no: uses are described as purposes, with no named decision.'
+  independent: 'yes: a BBC report of November 2024, which also quotes critics.'
+  checked: '2026-11-30'
+  note: 'One source dates the lidar survey of the islands to a United Nations Development Programme project in 2019, before the Digital Nation was announced. The pages that would settle this, and a public coastal hazard viewer that a search result mentioned, refused automated reading.'
 provenance:
   origin: agent
   sources:
