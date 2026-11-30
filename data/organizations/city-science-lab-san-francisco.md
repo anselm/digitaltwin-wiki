@@ -37,9 +37,11 @@ provenance:
       url: 'https://www.media.mit.edu/projects/city-science-lab-san-francisco/people/'
     - title: 'The City Science Network (MIT City Science)'
       url: 'https://www.cityscience.mit.edu/research/csnetwork'
+    - title: 'Overview. A civic simulation platform for San Francisco, MIT Media Lab'
+      url: 'https://www.media.mit.edu/projects/a-civic-simulation-platform-for-san-francisco/overview/'
   created: '2026-11-30'
   reviewed: '2026-11-30'
-  reviewed_by: 'Claude, from the three pages listed. The talks linked from the overview page, the summary of the SPUR talk and the events were not opened. Anselm named Peter Hirshberg as someone to follow, which led here.'
+  reviewed_by: 'Claude, from the four pages listed. The talks linked from the overview page, the summary of the SPUR talk and the events were not opened. Anselm named Peter Hirshberg as someone to follow, which led here.'
   status: draft
 ---
 City Science @ San Francisco is an effort to set up a lab in the city that builds models of its civic problems and puts them in front of residents, policymakers and advocates.[^1] On its own page at the MIT Media Lab it is marked "in development" and described as "a civic initiative actively seeking support to launch the lab" and to join the network of City Science labs affiliated with MIT.[^1] MIT's page for that network lists San Francisco with the date 2025 and the themes of dynamic urban planning, "beyond zoning" and community engagement.[^3]
@@ -54,6 +56,7 @@ The page describes the method as four steps: model the linked systems, map which
 
 ## What exists so far
 
+- **An exhibit.** MIT's page for it describes an interactive table with a 3D model of the city, vertical screens, and recorded interviews with residents. It compares two scenarios, current zoning and Family Zoning, on housing, mobility and amenities, with weights the page says came from residents.[^4] The page does not say how the figures behind those measures are computed.
 - **A CityScope for San Francisco**, prototyped by MIT City Science. [CityScope](/communication/mit-cityscope/) is the group's table-top and screen platform for planning in a group. A photograph shows it being demonstrated to Mayor Daniel Lurie, and an early version shows the possible effect of Family Zoning on the Inner Richmond neighbourhood.[^1]
 - **A parcel map** of zoning and construction patterns that marks smaller lots with more potential for redevelopment if buildings with a single staircase are permitted.[^1]
 - **Public events.** A City Science Fair at the Internet Archive in September 2025 invited residents of the Richmond to try the tools. The work was shown on stage at OpenAI DevDay, and through 2025 the team worked with the planning association SPUR, the city's planning department, its Office of Economic and Workforce Development and community groups.[^1]
@@ -63,6 +66,8 @@ The page names [Peter Hirshberg](/people/peter-hirshberg/) at its head and shows
 
 ## What is not yet known
 
-The lab has not launched, and the page does not say who funds it or when it will. No model, code or data specific to San Francisco is linked from the pages read. The claims about what the model will let people test describe an aim. The pages do not report a result.
+The lab has not launched, and the page does not say who funds it or when it will. No code, data or description of method for San Francisco is linked from the pages read. CityScope as a platform is open source; whether the San Francisco work is, the pages do not say. What exists is a demonstration that people have seen. The statements about what the model will let a policymaker or developer test describe an aim, and the pages report no result.
+
+A model of the region's land use that an agency does run, with public code, is [Bay Area UrbanSim](/twins/bay-area-urbansim/).
 
 The wiki's page on [housing and land use](/questions/housing-and-land-use/) describes the kind of model this question needs and the open tools for it.

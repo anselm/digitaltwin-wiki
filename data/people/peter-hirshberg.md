@@ -2,9 +2,9 @@
 about:
   label: Peter Hirshberg
   description: >-
-    San Francisco entrepreneur and civic organiser: co-founder of Gray Area
-    and the Maker City Project, and the named lead of the effort to set up a
-    City Science lab that models the city's housing.
+    San Francisco entrepreneur, co-founder of Gray Area and the Maker City
+    Project, named at the head of the effort to set up a City Science lab to
+    model the city's housing. The lab has published no model.
   tags:
     - San Francisco
     - civic innovation
@@ -36,11 +36,13 @@ provenance:
   reviewed_by: 'Claude, from the five pages listed. All but the first are biographies published by organisations he is part of, or his own site. The Aspen Institute page refused automated reading. Anselm named him as someone worth following and sent a summary with links; only pages opened here are cited.'
   status: draft
 ---
-Peter Hirshberg is an entrepreneur in San Francisco whose civic projects, dating back at least to 2011, run from open data and prototyping in public to a model of the city's housing.[^1,2,4] He is on this shelf for the last of these. He is the person named at the head of the page for [City Science Lab @ San Francisco](/organizations/city-science-lab-san-francisco/), an initiative with MIT's City Science group to model the city's housing, zoning, transit and finance as one system, and a photograph there shows him demonstrating its CityScope model to the mayor.[^1] That page does not give his title.
+Peter Hirshberg is an entrepreneur in San Francisco whose civic projects, dating back at least to 2011, run from open data and prototyping in public to a model of the city's housing.[^1,2,4] He is on this shelf for the last of these, and that work has so far produced a demonstration, not a published model. He is the person named at the head of the page for [City Science Lab @ San Francisco](/organizations/city-science-lab-san-francisco/), an initiative with MIT's City Science group to model the city's housing, zoning, transit and finance as one system, and a photograph there shows him demonstrating its CityScope model to the mayor.[^1] That page does not give his title.
 
 ## Civic work
 
-- **Gray Area.** He co-founded the San Francisco arts and technology centre and is its Chairperson Emeritus.[^2,3] Through it he ran Urban Prototyping, which his Maker City biography calls "a global movement that engages citizens in the co-creation and co-planning of their cities", and open data events and hackathons in San Francisco, Singapore, New York, Hong Kong and London.[^2] Its Summer of Smart in 2011, with the city's Department of Technology, tied open data to the mayoral race.[^4]
+Everything in this section and the next comes from biographies published by his own organisations or by bodies he belongs to. No independent account was read.
+
+- **Gray Area.** He co-founded the San Francisco arts and technology centre and is its Chairperson Emeritus.[^2,3] His Maker City biography credits him with its Urban Prototyping programme and with open data events and hackathons in San Francisco, Singapore, New York, Hong Kong and London.[^2] None of the pages read links a dataset, a prototype or a result from them. Its Summer of Smart in 2011, with the city's Department of Technology, tied open data to the mayoral race.[^4]
 - **Maker City Project.** He is co-founder and chairman of an organisation that helps cities try new forms of civic engagement and economic development.[^2] With Dale Dougherty and Marcia Kadanoff he wrote *Maker City: A practical guide to reinventing our cities* (2016), funded by the Kauffman Foundation.[^2,4,5]
 - **City Innovate.** He co-founded this foundation with the San Francisco mayor's office, UC Berkeley and the MIT Media Lab to promote a network of civic innovation centres.[^2]
 - **United Nations Global Pulse.** As an adviser he addressed a session of the General Assembly on real-time data for development in November 2011.[^2,4]
