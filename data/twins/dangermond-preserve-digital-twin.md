@@ -40,6 +40,16 @@ relations:
     target: platforms/esri-arcgis
   - predicate: cites
     target: articles/metcalfe-digital-twin-maturity-levels
+evidence:
+  verdict: 'inspectable'
+  kind: 'A public data hub with dashboards for one nature preserve. It monitors and shares data; it does not simulate.'
+  runs: 'yes: the hub and its search answer without a login. Some content is for staff and partners only.'
+  method: 'yes: an open-access paper by the team describes the architecture and tools.'
+  code: 'partly: one catalogue application is public at github.com/SPARLab/TNC-DigitalTwin, with no licence file. The data pipeline and dashboards are not public.'
+  data: 'partly: the hub listed 155 public items to an anonymous reader, some of them third-party layers. The makers figure of nearly 1,000 layers was not reproduced. No licence is stated on the data page.'
+  used: 'partly: a trade-press article quoting the team says modelling of stream flows led to the removal of two dams. No independent source was found.'
+  independent: 'no.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

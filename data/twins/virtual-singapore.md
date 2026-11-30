@@ -28,6 +28,16 @@ open:
   data: closed
   api: unknown
   participation: closed
+evidence:
+  verdict: 'announced'
+  kind: 'A government 3D city model on a commercial platform. It may run inside government; nothing was found that the public can open.'
+  runs: 'no: for the public. A government article of March 2017 said it was "targeted to be ready by 2018 for use by government agencies". Every Singapore Land Authority address tried for it returned not found.'
+  method: 'no: only promotional descriptions were found.'
+  code: 'no: it is built on a proprietary platform from Dassault Systèmes.'
+  data: 'no: no download or interface to the model was found.'
+  used: 'unknown: the pages give intended uses and no named decision.'
+  independent: 'no: the sources are a government agency article and the vendors customer story.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

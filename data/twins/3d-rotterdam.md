@@ -30,6 +30,15 @@ open:
     per neighbourhood as CityGML or DWG, or streamed from public 3D Tiles
     endpoints; no licence is named.
 domains: [places]
+evidence:
+  verdict: 'inspectable'
+  kind: 'A 3D dataset of the city with a viewer. Apart from a shadow tool, nothing is simulated.'
+  runs: 'yes: the viewer and the building tiles answer at 3drotterdam.nl. It was not watched rendering.'
+  method: 'partly: the city names its sources, capture methods and update cycles. No technical paper was found.'
+  code: 'partly: the viewer is built on the open VC Map framework (github.com/virtualcitySYSTEMS/map-ui). No repository for Rotterdams own configuration or pipeline was found.'
+  data: 'yes: the city offers the model as a 3D Tiles service, as exports from the viewer and by order for larger areas, free of charge. No licence is named.'
+  used: 'partly: a wind study filed with a permit application for a tower in 2023 used the model as the geometry of the surroundings. The permit decision itself was not found.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

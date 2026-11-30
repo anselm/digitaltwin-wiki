@@ -26,6 +26,17 @@ open:
   data: unknown
   api: unknown
   participation: unknown
+evidence:
+  verdict: 'announced'
+  kind: 'A field project that planted elkhorn coral in three Caribbean countries and measured waves. It is not a model a reader can open.'
+  runs: 'no: there is nothing to run. The planting was real: the Antigua component reports about 2,500 coral colonies established.'
+  method: 'partly: a preprint by project partners reports wave simulations of coral restoration. It does not name this project; the link is inferred from its authors and funder.'
+  code: 'no: the preprint offers scripts "upon reasonable request".'
+  data: 'no: the preprint says data "will be deposited in a public repository" before publication.'
+  used: 'no: only intended outputs are stated.'
+  independent: 'no.'
+  checked: '2026-11-30'
+  note: 'The entry is filed as a twin and marked as a verified simulation case from the October import. Neither listed source describes a simulation. It belongs on another shelf or should be removed.'
 provenance:
   origin: agent
   sources:

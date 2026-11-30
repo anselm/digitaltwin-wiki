@@ -29,6 +29,17 @@ open:
 domains:
   - water
   - ecology
+evidence:
+  verdict: 'announced'
+  kind: 'A project that says it has built a 3D reef viewer for Palmyra Atoll. The public can open a landing page, a one-page summary and three videos.'
+  runs: 'no: the site links no viewer. Its funding record at the US National Science Foundation shows the award expired on 31 August 2025.'
+  method: 'partly: the projects outcomes report to the funder describes the design. No public documentation was found, and its papers are listed as under review or in press.'
+  code: 'no: no repository was found. The outcomes report says three patent applications were filed and "one commercial license agreement finalized".'
+  data: 'no: no download, portal or interface was found.'
+  used: 'no: the makers report trials with users and no decision.'
+  independent: 'no: every source is the project or its report to its funder.'
+  checked: '2026-11-30'
+  note: 'The entry says the site presents the work as public infrastructure. The report to the funder describes a trademark, patents, a commercial licence and a start-up.'
 provenance:
   origin: agent
   sources:

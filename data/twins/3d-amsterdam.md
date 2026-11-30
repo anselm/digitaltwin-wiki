@@ -29,6 +29,15 @@ open:
     EUPL-1.2 and asks municipalities to contribute; the viewer's own data
     terms are not stated on the pages read.
 domains: [places]
+evidence:
+  verdict: 'inspectable'
+  kind: 'A 3D viewer of the city. It shows data and the fall of sunlight; nothing found simulates the city forward in time.'
+  runs: 'yes: the viewer page and its application files load at 3d.amsterdam.nl (version 1.0.756 on the day checked). It was not watched rendering.'
+  method: 'partly: a user manual and developer documentation, and one page accounting for the sun-position calculation. The makers say the software is for visualising data.'
+  code: 'yes: github.com/Netherlands3D/twin and the older github.com/Amsterdam/Netherlands3D both exist, under the European Union Public Licence 1.2.'
+  data: 'partly: the manual describes exporting 100 by 100 metre sections from the viewer. The export was not tried and no data licence was found.'
+  used: 'unknown: no named decision was found.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

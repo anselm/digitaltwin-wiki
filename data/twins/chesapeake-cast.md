@@ -31,6 +31,16 @@ open:
     to everyone who asks; model changes come from the Bay Program
     partnership, the states and the EPA.
 domains: [water, ecology]
+evidence:
+  verdict: 'inspectable'
+  kind: 'A hosted calculator that estimates average pollutant loads and costs for a chosen area and set of practices. It gives a time-averaged answer and does not step forward through time.'
+  runs: 'partly: the site, its data downloads and public reports open without a login. Building a scenario needs an account, which the makers say is granted to all who ask; this was not tried.'
+  method: 'yes: chapter-by-chapter model documentation, calibration plots and an independent scientific review are published. The index was read, the chapters were not.'
+  code: 'no: no repository was found for the tool or the watershed model behind it. A third-party add-on that reads its data exists (github.com/dkauf42/bayota).'
+  data: 'yes: the source data tables download as a workbook. No licence is stated.'
+  used: 'yes: the US Environmental Protection Agencys 2024 evaluation of Marylands progress against its Bay clean-up targets says it "uses the Chesapeake Assessment Scenario Tool (CAST) 2019".'
+  independent: 'yes: the EPA evaluation is by a regulator, though one that is a partner in the programme.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

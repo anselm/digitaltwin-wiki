@@ -29,6 +29,16 @@ open:
   api: unknown
   participation: partly
   licence: 'CC BY 4.0 (Helsinki 3D mesh)'
+evidence:
+  verdict: 'inspectable'
+  kind: 'Two separate things in one entry. Helsinki: open 3D datasets with viewers, and an energy atlas that includes simulated heating demand. Bologna: a project still being built.'
+  runs: 'partly: Helsinkis 3D viewer and its Energy and Climate Atlas answer. Bologna has nothing public; the municipalitys slides of June 2026 list finishing the platform and launching it as steps to come.'
+  method: 'partly: for Helsinki, the citys page and a peer-reviewed paper on the atlass heating simulation. For Bologna, a slide deck of intentions.'
+  code: 'partly: Helsinki links the open database it uses (github.com/3dcitydb/3dcitydb), not code of its own. A repository at github.com/fbk-most/civic-digital-twins has a Bologna mobility example; no page read says it is the Bologna twins platform.'
+  data: 'partly: Helsinki states CC BY 4.0 for its models, but both download addresses failed on the day checked. Bologna has none.'
+  used: 'unknown: no named decision was found for either city.'
+  checked: '2026-11-30'
+  note: 'The verdict applies to Helsinki. Bologna alone would be "described by its makers; nothing found that a reader can open". The entrys only Bologna source did not open on the day checked, so its Bologna statements are unverified. The entry should be split in two.'
 provenance:
   origin: agent
   sources:

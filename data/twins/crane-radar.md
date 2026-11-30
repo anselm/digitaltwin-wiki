@@ -39,6 +39,16 @@ relations:
     target: data-sources/ecology/movebank
   - predicate: needs
     target: data-sources/climate/era5
+evidence:
+  verdict: 'inspectable'
+  kind: 'A small forecasting model, run by volunteers: it projects reported crane flocks a few hours ahead from wind forecasts and a flight model.'
+  runs: 'yes: the web application answers with no login. It was not watched showing live data.'
+  method: 'yes: a peer-reviewed open paper describes the model, its deployment and its limits.'
+  code: 'partly: a snapshot of the code is deposited in a data archive and downloads. It cannot run as it stands, because the connections to the wind forecasts and the sightings "are not included in these files". No git repository was found.'
+  data: 'partly: the sightings and forecasts come from third parties and need their permission. The deposit is under CC BY-NC-SA 4.0.'
+  used: 'no: it serves birdwatchers. The paper says an evaluation of its contribution to decisions "is, however, still missing".'
+  independent: 'yes: the paper is peer reviewed, though written by the projects own team.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

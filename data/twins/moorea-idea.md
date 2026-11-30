@@ -27,6 +27,16 @@ open:
   api: unknown
   participation: unknown
 domains: [ecology, places, people]
+evidence:
+  verdict: 'announced'
+  kind: 'A research consortiums plan, dating from 2013, to build a simulator of the island of Moorea. No model was found.'
+  runs: 'no: the consortiums page describes it in the future tense: "The Moorea IDEA will be a sustainability simulator". The project address printed in its 2016 paper no longer resolves.'
+  method: 'partly: a 2016 paper sets out the intent and a 2021 preprint proposes a method. Neither documents a working simulator.'
+  code: 'no: none was found.'
+  data: 'unknown: no output of the simulator was found. The page points to neighbouring data projects, which were not opened.'
+  used: 'no: nothing was found.'
+  independent: 'no.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

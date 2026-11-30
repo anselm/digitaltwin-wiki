@@ -32,6 +32,16 @@ open:
     released as open source, and data can be reached through a visualisation
     portal, a Data Brokering Layer API or directly from the host agencies.
 domains: [water, ecology]
+evidence:
+  verdict: 'inspectable'
+  kind: 'A hydrodynamic and biogeochemical model of the Great Barrier Reef with open results. Its daily near-real-time runs stopped in January 2024; what continues is a reconstruction of past conditions, extended from time to time.'
+  runs: 'partly: the data explorer, visualisations and data interface answer. The makers write that they chose "to cease operation of the GBR4 near-real-time models", with the datasets ending on 17 January 2024.'
+  method: 'yes: the models and the software they run on are described on the projects site.'
+  code: 'yes: the modelling software is public at github.com/csiro-coasts/EMS under CSIROs own terms, which permit redistribution and use. Tools for reading the output are at github.com/open-AIMS/ereefs.'
+  data: 'yes: model results are served openly under CC BY 4.0.'
+  used: 'yes: by the makers account, to set the water quality targets of the Reef 2050 plan and to score the last five Reef Water Quality Report Cards. The government pages that would confirm it refused automated reading.'
+  checked: '2026-11-30'
+  note: 'The entrys statement that the site shows current conditions, and its marking as operational, predate this check and need revising.'
 provenance:
   origin: agent
   sources:

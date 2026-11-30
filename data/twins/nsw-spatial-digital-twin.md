@@ -31,6 +31,16 @@ open:
     holds 1,000+ datasets with API access and downloads subject to the
     sharing permissions each data owner sets.
 domains: [places]
+evidence:
+  verdict: 'inspectable'
+  kind: 'A state map viewer and data-sharing portal. The statements about simulation and real-time feeds are the makers and were not verified.'
+  runs: 'yes: the SDT Explorer viewer answers. It was not watched rendering.'
+  method: 'partly: a products and services catalogue, promotional in tone. No technical documentation was found.'
+  code: 'no: no repository was found.'
+  data: 'partly: a public directory lists map services, but the folder marked public asked for a token and an anonymous search of the portal returned nothing.'
+  used: 'partly: the makers catalogue names one case, a site assessment for the Department of Education. No independent source was found.'
+  checked: '2026-11-30'
+  note: 'The verdict is weak: the viewer is public, most data sits behind permissions and there is no code.'
 provenance:
   origin: agent
   sources:

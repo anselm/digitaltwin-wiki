@@ -30,6 +30,15 @@ open:
     under the PDDL; the citySchema stewardship architecture it is managed
     with is described as open source.
 domains: [places]
+evidence:
+  verdict: 'inspectable'
+  kind: 'A 3D dataset of the city with a viewer. Nothing is simulated.'
+  runs: 'yes: the public web viewer answers and its listing was updated in November 2026. It was not watched rendering.'
+  method: 'yes: a published data documentation covers tiling, coordinates, the data dictionary and levels of detail.'
+  code: 'no: the city calls its citySchema tooling open source, but no repository was found.'
+  data: 'yes: tiles download from the planning agency under the Open Data Commons Public Domain Dedication and License.'
+  used: 'unknown: only the agencys general statements were found, with no named case.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:

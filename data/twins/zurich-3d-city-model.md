@@ -27,6 +27,15 @@ open:
     Each dataset is marked free of usage restrictions, downloadable whole or
     by clipped extent, and served as WMS, WFS and WMTS.
 domains: [places]
+evidence:
+  verdict: 'inspectable'
+  kind: 'Open 3D datasets of the city with a viewer. The only analysis found is height measuring and shadow.'
+  runs: 'yes: the Zürich Virtuell viewer answers. It was not watched rendering.'
+  method: 'yes: each dataset page says how it is derived, and a paper by city staff describes the whole (Schrotter and Hürzeler, 2020).'
+  code: 'no: no repository was found.'
+  data: 'yes: the whole-city model downloads from the citys open data catalogue under CC0.'
+  used: 'partly: the citys own paper says 3D models built on it were the basis for the municipal structure plan of 2018. The source is the maker.'
+  checked: '2026-11-30'
 provenance:
   origin: agent
   sources:
