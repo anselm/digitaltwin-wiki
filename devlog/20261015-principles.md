@@ -140,6 +140,35 @@ find. Promotion to proposed or public is Anselm's, per entry or in batches.
 Nothing invented: no fact, date, url, author or title that a source did not
 state; "I guessed" when guessing.
 
+## Real examples, backed by something a reader can check (Anselm, 2026-11-30)
+
+"I definitely am concerned about fatuous or self inflationary claims.
+People say all kinds of things, the web repeats those statements blithely
+- we really have to focus on real examples, backed by real open source
+repositories - we have to be sober, concrete, a real service."
+
+What follows from it:
+
+- A model, twin or tool earns an entry on the strength of something a
+  reader can open: a repository, a running service, published data, a
+  written method. An announcement, a talk or a biography is not that.
+- Before an entry says a model exists, it answers four questions from a
+  page that was read: can it be run or seen; is the method written down;
+  are the code and data obtainable; has a result been used for a
+  decision. "Unknown" is an acceptable answer and is written into the
+  entry. Silence is not.
+- An entry that says something is open source cites the repository.
+  `node tools/evidence.js` checks that every engine and twin does, and
+  that each repository cited exists.
+- What an organisation or a person says about themselves is reported as
+  their statement, or left out. A search assistant's summary is a list of
+  leads and is never a source.
+- People get an entry for work a reader can use or read: a model, a
+  method, a book, a paper. Standing and titles are not enough.
+- A thing that is announced and not yet published may still be worth an
+  entry, as a case to watch, when the entry says plainly what exists and
+  what does not.
+
 ## Large folders are split into subfolders (Anselm, 2026-11-27)
 
 "As a general policy lets break up large folders into sub folders. This

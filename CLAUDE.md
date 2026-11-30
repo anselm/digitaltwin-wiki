@@ -71,6 +71,7 @@ before committing. The tell count is a census, not a gate. Every tool is in
 - `node tools/dates.js`: when each entry was first written and last changed, from the git history; every page shows them under its title with who worked on it. The build and the deploy run it. Who worked on a page follows from `provenance.origin` and `provenance.author`, or is named outright in `provenance.by`.
 - `node tools/fetch-depictions.js`: a picture for entries without one, from the maker's own page.
 - `node tools/coverage.js`: someone else's list against our entries.
+- `node tools/evidence.js`: for every engine and twin, whether it cites a source repository and whether that repository exists. The bar it serves (Anselm, 2026-11-30: real examples, backed by real repositories; sober, concrete) is in the principles entry under "Real examples".
 - `node tools/scan.js`: new items from known sources into `inbox/`.
 - `deploy/pages-build.sh`: what the publish workflow runs; `deploy/deploy.sh` is the old rsync to the exe.dev VM, kept until the VM is stopped.
 

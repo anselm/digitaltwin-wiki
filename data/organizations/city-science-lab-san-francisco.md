@@ -41,7 +41,7 @@ provenance:
       url: 'https://www.media.mit.edu/projects/a-civic-simulation-platform-for-san-francisco/overview/'
   created: '2026-11-30'
   reviewed: '2026-11-30'
-  reviewed_by: 'Claude, from the four pages listed. The talks linked from the overview page, the summary of the SPUR talk and the events were not opened. Anselm named Peter Hirshberg as someone to follow, which led here.'
+  reviewed_by: 'Claude, from the four pages listed. The talks linked from the overview page, the summary of the SPUR talk and the events were not opened. Anselm named Peter Hirshberg, which led here.'
   status: draft
 ---
 City Science @ San Francisco is an effort to set up a lab in the city that builds models of its civic problems and puts them in front of residents, policymakers and advocates.[^1] On its own page at the MIT Media Lab it is marked "in development" and described as "a civic initiative actively seeking support to launch the lab" and to join the network of City Science labs affiliated with MIT.[^1] MIT's page for that network lists San Francisco with the date 2025 and the themes of dynamic urban planning, "beyond zoning" and community engagement.[^3]
@@ -62,7 +62,7 @@ The page describes the method as four steps: model the linked systems, map which
 - **Public events.** A City Science Fair at the Internet Archive in September 2025 invited residents of the Richmond to try the tools. The work was shown on stage at OpenAI DevDay, and through 2025 the team worked with the planning association SPUR, the city's planning department, its Office of Economic and Workforce Development and community groups.[^1]
 - **A statement of intent from the city.** The page reports that the mayor "announced the intention of the city of San Francisco to collaborate with CS@SF after it's launch".[^1]
 
-The page names [Peter Hirshberg](/people/peter-hirshberg/) at its head and shows him presenting the work. Its list of people is drawn from MIT's City Science group, among them Kent Larson and Ariel Noyman.[^1,2]
+The page names Peter Hirshberg, a San Francisco entrepreneur, at its head and shows him presenting the work. Its list of people is drawn from MIT's City Science group, among them Kent Larson and Ariel Noyman.[^1,2]
 
 ## What is not yet known
 

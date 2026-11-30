@@ -18,7 +18,7 @@ A short record of how the site has changed, newest first. The full reasoning beh
 
 ## 2026
 
-**30 November.** Two entries on an effort to model San Francisco's housing: the [City Science Lab @ San Francisco](/organizations/city-science-lab-san-francisco/), still in development with MIT, and [Peter Hirshberg](/people/peter-hirshberg/), who is named at its head.
+**30 November.** Two entries on modelling the future of San Francisco and its region. [Bay Area UrbanSim](/twins/bay-area-urbansim/) is the land use forecast the regional agency runs, with public code. The [City Science Lab @ San Francisco](/organizations/city-science-lab-san-francisco/), in development with MIT, has shown a demonstration and published no model. The wiki now checks whether each engine and twin cites a source repository that exists.
 
 **27 November.** The three largest shelves are split into subfolders, and addresses moved with them. [Engines](/engines/) are filed by subject, such as [weather and climate](/engines/weather-and-climate/); [Data sources](/data-sources/) and [Articles](/articles/) by domain, such as [water](/data-sources/water/). Each subfolder has a page of its own and the shelf page still lists everything. Old addresses for these entries no longer work.
 
