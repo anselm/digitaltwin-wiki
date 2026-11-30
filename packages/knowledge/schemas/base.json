@@ -13,6 +13,7 @@
     "feed":       { "fields": ["url", "format", "filter", "match", "terms"] },
     "vocabulary": { "fields": ["terms"] },
     "open":       { "fields": ["source", "data", "api", "participation", "licence", "note"] },
+    "evidence":   { "fields": ["verdict", "kind", "runs", "method", "code", "data", "used", "independent", "checked", "note"] },
     "import":     { "fields": ["source", "id", "kind", "family", "priority", "verified", "posts", "posters"] },
     "relation":   { "fields": ["subject", "predicate", "object", "begins", "ends"] }
   },

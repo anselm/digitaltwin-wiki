@@ -65,6 +65,16 @@ function headOf(e, id, view) {
   const work = a?.url && !String(a.url).startsWith('/') ? { url: a.url, authors: a.authors || [], published: a.published ? String(a.published).slice(0, 10) : '', publisher: a.publisher || '' } : null
   return { ...isoStamp(e), people, kind: view === 'home' ? 'home' : e.section ? 'shelf' : 'page', trail, work }
 }
+// What was checked about an entry's claim to exist (devlog/20261015-principles.md, "Real examples"): five questions, each
+// answered yes, partly, no or unknown with a sentence, and a verdict. Shown on the page under its openness.
+const VERDICTS = { inspectable: 'Can be seen or run, and its code or data can be had', 'running-closed': 'Runs, but its code and data are not public', announced: 'Described by its makers; nothing found that a reader can open', ended: 'Existed and is no longer available', undetermined: 'Could not be determined' }
+const ASKED = [['runs', 'Can it be seen or run?'], ['method', 'Is the method written down?'], ['code', 'Is the code public?'], ['data', 'Is the data public?'], ['used', 'Has a result been used?'], ['independent', 'Is there an independent account?']]
+function evidenceOf(e) {
+  const v = e.evidence
+  if (!v) return null
+  const rows = ASKED.filter(([k]) => v[k]).map(([k, q]) => { const m = String(v[k]).match(/^(yes|partly|no|unknown)\b[:.,]?\s*(.*)$/is); return { q, answer: m ? m[1].toLowerCase() : '', text: m ? m[2] : String(v[k]) } })
+  return { verdict: VERDICTS[v.verdict] || v.verdict || '', key: v.verdict || '', kind: v.kind || '', rows, checked: day(v.checked), note: v.note || '' }
+}
 const kindLabel = (k) => ({ datasource: 'data source', twin: 'digital twin', video: 'video channel' })[k] || k
 const plural = (k) => ({ story: 'stories', 'data source': 'data sources' })[k] || `${k}s`
 
@@ -202,6 +212,6 @@ export function load({ params }) {
   }
   // prose and flow: the entry itself, its kind fields, relations and provenance
   const kinds = store.kindsOf(e).map((k) => ({ label: kindLabel(k), fields: Object.entries(e[k] || {}).filter(([f, v]) => v !== undefined && v !== null && v !== '' && !['steps', 'start', 'end', 'order'].includes(f)).map(([f, v]) => ({ field: f.replace(/_/g, ' '), value: Array.isArray(v) ? v.join(', ') : String(v), url: /^(https?:|\/)/.test(String(v)) ? String(v) : null })) }))  // a root-relative value, such as a file kept beside the entry, links too
-  return { ...base, kinds, chips: chips(e), open: e.open || null, related: store.related(id).map((g) => ({ label: g.label, items: g.items.map((i) => ({ ...card(i.entity), note: i.note })) })),
+  return { ...base, kinds, chips: chips(e), open: e.open || null, evidence: evidenceOf(e), related: store.related(id).map((g) => ({ label: g.label, items: g.items.map((i) => ({ ...card(i.entity), note: i.note })) })),
     stamp: stamp(e), provenance: e.provenance || {}, flow: e.flow || null, depiction: e.about.depiction ? (/^https?:/.test(e.about.depiction) ? e.about.depiction : `/${e.dir ? e.dir + '/' : ''}${e.about.depiction}`) : null, depictionCredit: e.about.depiction_credit || '' }
 }

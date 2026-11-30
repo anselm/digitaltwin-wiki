@@ -9,6 +9,15 @@
 {#if data.stamp.by || data.stamp.created}<p class="mt-2 text-xs text-muted">{[data.stamp.by && `Worked on by ${data.stamp.by}`, data.stamp.created && `first written ${data.stamp.created}`, data.stamp.changed && `last changed ${data.stamp.changed}`].filter(Boolean).join(' · ')}</p>{/if}
 {#if data.chips.length}<p class="mt-2 flex gap-1 flex-wrap">{#each data.chips as c}<a href={c.url} class="text-xs text-ink px-1.5 rounded-sm" style="background:{c.colour}55">{c.label}</a>{/each}</p>{/if}
 {#if data.open}<p class="mt-2 text-xs text-muted">What is reusable: <Open open={data.open} full={true} />{#if data.open.note} <span>{data.open.note}</span>{/if}</p>{/if}
+{#if data.evidence}
+  <section class="mt-4 border border-line rounded-sm p-3 text-sm">
+    <p><span class="text-xs uppercase tracking-wide text-muted">What we could check{#if data.evidence.checked}, {data.evidence.checked}{/if}</span><br /><strong>{data.evidence.verdict}.</strong>{#if data.evidence.kind} {data.evidence.kind}{/if}</p>
+    <dl class="mt-2 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+      {#each data.evidence.rows as r}<dt class="text-muted">{r.q}</dt><dd>{#if r.answer}<strong>{r.answer[0].toUpperCase() + r.answer.slice(1)}.</strong> {/if}{r.text}</dd>{/each}
+    </dl>
+    {#if data.evidence.note}<p class="mt-2 text-muted">{data.evidence.note}</p>{/if}
+  </section>
+{/if}
 {#if data.depiction}<img src={data.depiction} alt="" class="mt-4 max-w-full rounded-sm dark:brightness-90" />{#if data.depictionCredit}<p class="mt-1 text-xs text-muted">{data.depictionCredit}</p>{/if}{/if}
 
 {#if data.flow}
