@@ -18,7 +18,7 @@ const store = await openStore('data')
 const entries = store.entities.filter((e) => only.includes(e.id.split('/')[0]) && !e.section && (e.tool || e.twin))
 
 const HOSTS = /https?:\/\/(?:www\.)?(github\.com|raw\.githubusercontent\.com|gitlab\.com|codeberg\.org|bitbucket\.org)\/([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)/g
-const NOT_REPOS = new Set(['orgs', 'sponsors', 'topics', 'features', 'about', 'search', 'collections'])
+const NOT_REPOS = new Set(['wiki', 'orgs', 'sponsors', 'topics', 'features', 'about', 'search', 'collections'])
 const reposOf = (e) => {
   const text = fs.readFileSync(path.join('data', e.file), 'utf8')
   const found = new Set()
