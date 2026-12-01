@@ -18,6 +18,8 @@ A short record of how the site has changed, newest first. The full reasoning beh
 
 ## 2026
 
+**1 December.** A history entry for the [Living Earth Simulator](/articles/living-earth-simulator/), a 2010 plan to simulate the planet's societies and economies that bid for a billion euros of European funding and was never built, with what was said for and against it at the time.
+
 **30 November.** Every entry on the [Notable twins](/twins/) shelf was checked for what a reader can actually open. Each now shows whether it can be seen or run, whether its method, code and data are public, and whether a result has been used for a decision. Of 29 checked, 14 can be seen or run and have code or data to be had; nine are described by their makers and offer nothing a reader can open. Several city entries turn out to be 3D datasets with viewers that simulate nothing, and now say so. The wiki's rule from here on is that an entry rests on something a reader can check.
 
 **30 November.** Two entries on modelling the future of San Francisco and its region. [Bay Area UrbanSim](/twins/bay-area-urbansim/) is the land use forecast the regional agency runs, with public code. The [City Science Lab @ San Francisco](/organizations/city-science-lab-san-francisco/), in development with MIT, has shown a demonstration and published no model. The wiki now checks whether each engine and twin cites a source repository that exists.
