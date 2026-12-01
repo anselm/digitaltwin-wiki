@@ -43,6 +43,8 @@ evidence:
   independent: 'partly: the papers are peer reviewed and written by the developers.'
   checked: '2026-12-01'
 relations:
+  - predicate: answers
+    target: questions/forests
   - predicate: built_on
     target: engines/ecosystems-and-land/ed2
 provenance:

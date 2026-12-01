@@ -44,6 +44,8 @@ evidence:
   independent: 'partly: the papers are peer reviewed and written by the models developers.'
   checked: '2026-12-01'
 relations:
+  - predicate: answers
+    target: questions/forests
   - predicate: alternative_to
     target: engines/ecosystems-and-land/fates
 provenance:

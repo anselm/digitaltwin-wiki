@@ -44,6 +44,8 @@ evidence:
   independent: 'partly: studies by many groups are listed, on the projects own list.'
   checked: '2026-12-01'
 relations:
+  - predicate: answers
+    target: questions/forests
   - predicate: alternative_to
     target: engines/ecosystems-and-land/iland
 provenance:

@@ -18,6 +18,8 @@ A short record of how the site has changed, newest first. The full reasoning beh
 
 ## 2026
 
+**1 December.** The wiki could describe how to observe a forest and not how to simulate one. It now has seven open models that grow a forest forward in time, from [3-PG](/engines/ecosystems-and-land/3-pg/), which runs one stand in seconds, to [iLand](/engines/ecosystems-and-land/iland/), which follows every tree across a landscape through fire and wind; the toolbox [PEcAn](/engines/ecosystems-and-land/pecan/) for correcting such a model with new observations; and [GEDI](/data-sources/ecology/gedi/), the satellite laser that measures forest height. A new page, [A forest over time](/questions/forests/), walks the steps from measuring a forest to running it forward. Each entry shows what was checked about it.
+
 **1 December.** New entry for [GeoAI](/capture/geoai/), an open Python package that wraps the steps of applying machine learning to satellite and aerial imagery, with its repository, licence and release record checked.
 
 **1 December.** A history entry for the [Living Earth Simulator](/articles/living-earth-simulator/), a 2010 plan to simulate the planet's societies and economies that bid for a billion euros of European funding and was never built, with what was said for and against it at the time.

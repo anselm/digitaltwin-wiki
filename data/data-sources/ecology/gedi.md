@@ -43,7 +43,7 @@ evidence:
   checked: '2026-12-01'
 relations:
   - predicate: answers
-    target: questions/land-use-change
+    target: questions/forests
 provenance:
   origin: agent
   sources:

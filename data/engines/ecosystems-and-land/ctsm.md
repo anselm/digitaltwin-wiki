@@ -47,6 +47,8 @@ evidence:
   independent: 'partly: the papers are peer reviewed and written by the model''s developers.'
   checked: '2026-12-01'
 relations:
+  - predicate: answers
+    target: questions/forests
   - predicate: part_of
     target: engines/weather-and-climate/cesm
 provenance:
