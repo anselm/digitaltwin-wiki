@@ -62,6 +62,8 @@ provenance:
       url: 'https://3pg.forestry.ubc.ca/model-developers/'
     - title: '3-PG: model description (University of British Columbia)'
       url: 'https://3pg.forestry.ubc.ca/model-description/'
+    - title: 'trotsiuk/r3PG: LICENSE (GitHub)'
+      url: 'https://raw.githubusercontent.com/trotsiuk/r3PG/HEAD/LICENSE'
   created: '2026-12-01'
   reviewed: '2026-12-01'
   reviewed_by: 'Claude, from findings gathered by a research agent that opened the pages listed and quoted each; the licence file, the latest tag and two or three quotations were rechecked against the live pages. The 1997 and 2020 papers were not read; the 2020 abstract was read through Crossref. Nothing was installed or run. The tier is Claude''s first reading.'
