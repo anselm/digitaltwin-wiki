@@ -65,3 +65,26 @@ updates. House policy since 21 November: commit on main, no branches.
 
 With the network open, the leads from 22 November can be followed: the
 journal and DOI of Almulhim's review, and the two datasets it leans on.
+
+## Added 2 December: Andreoni and Keith on masking methane
+
+Anselm sent https://www.nature.com/articles/s41558-026-02822-7 ("Solar
+geoengineering to offset short-lived greenhouse gases", Nature Climate
+Change, online 30 November 2026, open access). Written as
+`articles/climate/andreoni-keith-sai-offset-methane` (draft, tier 2),
+tagged for the shelf, with an evidence record.
+
+Read: abstract, main text, part of the methods, the availability, funding
+and competing-interest statements. Not read: supplement, extended data,
+result files. The code repository (PietroAndreoni/G-FAIR) exists; its
+README was read; no licence file was found at the usual name.
+
+The entry reports the paper's conclusion as the authors' and gives equal
+room to what the paper says it leaves out: it is a calculation at the
+margin of a programme assumed to exist, it does not price moral hazard or
+governance, and its termination case is not the ending of a whole
+programme. No critique by others was looked for; a response in the
+literature is likely and would belong on the entry when one appears.
+
+The solar branch of the shelf now has a cost analysis beside the Earth
+system experiments; the carbon branch still has one study.
