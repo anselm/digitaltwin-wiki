@@ -18,6 +18,8 @@ A short record of how the site has changed, newest first. The full reasoning beh
 
 ## 2026
 
+**3 December.** New entry for [Analemma](/articles/places/analemma-temporal-benchmark/), a benchmark that tests satellite models on a whole year of imagery. A plain model trained from nothing on monthly images beat most of the foundation models, and choices that earlier papers left unstated moved scores by more than the gaps between models.
+
 **2 December.** New entry for [DataONE](/data-sources/ecology/dataone/), one open search across some seventy environmental data repositories, with a live count of its records and where they come from.
 
 **2 December.** New entry on the [Geoengineering](/geoengineering/) shelf: a paper that [costs the use of stratospheric aerosol to mask methane's warming](/articles/climate/andreoni-keith-sai-offset-methane/) and finds the cost far less uncertain than for carbon dioxide, with what the analysis leaves out.

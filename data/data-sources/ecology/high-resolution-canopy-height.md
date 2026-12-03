@@ -31,6 +31,17 @@ open:
   participation: unknown
   licence: CC BY 4.0 for the maps; Apache 2.0 for the code and model weights
   note: The released code leaves out the step that corrects heights against GEDI spaceborne lidar, which the paper used. Source imagery is credited to Maxar.
+evidence:
+  verdict: 'inspectable'
+  kind: 'A map estimated by a model from imagery. It observes; it does not simulate.'
+  runs: 'unknown: the maps are described as free to download from a public bucket. No file was downloaded, and the viewer was not opened, on the day checked.'
+  method: 'yes: a paper describes the model and how it was trained.'
+  code: 'yes: github.com/facebookresearch/HighResCanopyHeight exists. The entry notes that the released code leaves out the correction against GEDI that the paper applied.'
+  data: 'yes: by the registry page read in October, under CC BY 4.0.'
+  used: 'unknown: no named use was looked for.'
+  independent: 'no: the sources are the makers'' own.'
+  checked: '2026-12-03'
+  note: 'Checked again when Anselm sent Meta''s page for the dataset. That page returned only its one-line description to automated reading, which agrees with this entry. Nothing newer than the entry was found.'
 provenance:
   origin: agent
   sources:
