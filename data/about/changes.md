@@ -18,6 +18,8 @@ A short record of how the site has changed, newest first. The full reasoning beh
 
 ## 2026
 
+**3 December.** Two new tools, each tried before it was written up. [ClimateSET](/engines/weather-and-climate/climateset/), released by Copernicus and the European Investment Bank on 30 November, flags which climate hazards are projected to change at a place over a project's life; its data are open and its software is not. [CloudFerro's similarity search](/capture/cloudferro-similarity-search/) finds look-alike places across 40 million satellite patches from a few words; it works, and does not say what model is behind it.
+
 **3 December.** New entry for [Analemma](/articles/places/analemma-temporal-benchmark/), a benchmark that tests satellite models on a whole year of imagery. A plain model trained from nothing on monthly images beat most of the foundation models, and choices that earlier papers left unstated moved scores by more than the gaps between models.
 
 **2 December.** New entry for [DataONE](/data-sources/ecology/dataone/), one open search across some seventy environmental data repositories, with a live count of its records and where they come from.

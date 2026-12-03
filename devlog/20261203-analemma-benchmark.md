@@ -44,3 +44,31 @@ The wiki has had this since 21 October as
 its one-line description to automated reading; the AWS registry page gave
 no text either on this day. The code repository exists. An evidence record
 was added to the entry; no fact in it changed.
+
+## Later the same day: ClimateSET and CloudFerro's similarity search
+
+Both sites are drawn by script, so plain fetching returned nothing. They
+were read with the container's Playwright and Chromium (launch with
+`proxy: { server: process.env.HTTPS_PROXY }`). That route works for any
+script-drawn page and for trying a tool before writing it up.
+
+**ClimateSET** (`engines/weather-and-climate/climateset`, tier 3). Released
+30 November 2026 by C3S and the EIB. Every FAQ answer was opened and read.
+The entry sets out the flagging rule (66 per cent of models beyond natural
+variability; 80 per cent agreeing on direction) and what follows from it:
+the tool reports change against 1991 to 2020, so a place that is already
+hazardous and stays so is not flagged. Its user guide calls it "an
+open-source tool"; its terms of use forbid copying or modifying it and no
+repository was found, so the wiki records it as closed software over open
+data. Its credits page and its about page give two different contract
+numbers (C3S1_431 and C3S2_431); the entry gives neither. Not opened: the
+technical documentation, the tutorial, the bias-adjustment paper
+(Peña-Izquierdo and others 2026). No screening was run to the end.
+
+**CloudFerro Similarity Search** (`capture/cloudferro-similarity-search`).
+A demo. One example search was run and returned 20 results in 2.8 seconds.
+The page names no model and links no code. The entry says so and does not
+judge the quality of the matches, which were not inspected. It is filed as
+running and closed. Whether a demo with no stated method belongs on the
+wiki at all is a fair question under the rule of 30 November; it is kept
+because it can be tried, and the entry is plain about what is unknown.
