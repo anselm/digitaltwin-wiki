@@ -68,3 +68,28 @@ To undo: delete the shelf's index.md and the tag from twelve entries.
   cause, as this one does in prose.
 - Ingest: `tools/scan.js` puts new items in `inbox/`. Nothing yet sorts
   an inbox item as observation, news or neither.
+
+## Added 4 December: where a paper like Yang and Zhao fits
+
+Anselm sent https://www.nature.com/articles/s41558-026-02819-2 and asked
+"Where do articles like this fit?" It is the kind the shelf was made for,
+with one complication: it is half measurement and half projection.
+
+Written as `articles/ecology/yang-zhao-soil-moisture-swings`, tagged
+`observation`. From the abstract and the data and code statements only;
+the article is paywalled.
+
+The rule used, which should hold for others like it. A paper goes on the
+Observations shelf when it reports a measured change with a size and a
+baseline. Where the same paper also projects, the entry keeps the two
+apart under one heading, says which numbers are which, and the shelf
+carries it for the measured part. A paper that only projects (fire risk
+to 2060, Thwaites) is not an observation and stays off the shelf. The
+shelf's three tests still decide: a target, a relationship, a threshold.
+This paper gives a target (240 TgC a year, 2001 to 2021) and a
+relationship (loss depends on the sequence of dry and wet, not the mean).
+
+A correction made while writing: the first draft said every forest model
+on the wiki except 3-PG runs on daily or shorter steps. LANDIS-II steps
+by the year and iLand runs many processes yearly. The entry now names
+only the ones checked.
