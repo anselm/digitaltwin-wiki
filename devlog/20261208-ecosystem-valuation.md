@@ -35,3 +35,35 @@ Not done: InVEST is still `proposed` with one source and no evidence
 record, and it is the open modelling tool all three entries point to. SEEA
 EA, the UN accounting framework Earth Economics says it follows, has no
 entry. Neither has ARIES, which I know of but did not check.
+
+## Later the same day: InVEST, a preprint, and eight books
+
+Anselm asked for more on InVEST, sent a SocArXiv preprint, and listed eight
+books on the economics of nature, asking whether any is worth referencing.
+
+**InVEST** rewritten (`engines/ecosystems-and-land/invest`). I read the
+repository's licence, release history and citation file, the package index
+and four user-guide chapters. A research agent gathered uses and validation
+studies; I spot-checked the user-guide quotes, the rename, and the abstracts
+of the two Redhead papers at PubMed and three others at OpenAlex. Evidence
+verdict: inspectable. Of six validation studies, two are favourable, three
+mixed, one unfavourable; two have authors from the maker. Not verified, and
+left out: the World Bank's "Economic Case for Nature", the Belize coastal
+plan, a Waikato council report, and any test of the carbon, pollination or
+coastal models. The git tag 3.21.1 exists while every download page says
+3.21.0. The software was not run.
+
+**The preprint** is `articles/people/vadavalli-hamar-settlement-organization`
+(Vadavalli, Campbell, Glowacki; 790 Hamar villages; an agent-based model).
+Read in full, 37 pages. The supplement and the code were not opened.
+
+**The books** became one page, `articles/ecology/valuing-ecosystems-reading`,
+an `article: {}` entry that is a reading list. It is the first of its kind
+here; if the form is wanted, a Reading shelf or tag could follow. No book
+was read. The rule applied: a free document with methods a reader can use
+on a place goes first; books of argument or reportage get one line each.
+Two official handbooks were added that Anselm did not list (SEEA Ecosystem
+Accounting, the UK's ENCA). Corrections to his list: On Natural Capital was
+first published in 2025, not 2024, and no page read confirms it is adapted
+from the Dasgupta Review. The IUCN PDF of Pearce and Moran is 104 pages
+against 172 in print, so it may not be the whole book.
