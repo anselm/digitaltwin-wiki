@@ -18,6 +18,8 @@ A short record of how the site has changed, newest first. The full reasoning beh
 
 ## 2026
 
+**8 December.** Putting a money value on what ecosystems provide. [Earth Economics](/organizations/earth-economics/) does it for clients and keeps its data to itself. The [Ecosystem Services Valuation Database](/data-sources/ecology/esvd/) holds 12,905 published values, free for non-commercial use. A [2014 paper](/articles/ecology/costanza-global-value-of-ecosystem-services-2014/) is where the figure of 125 trillion dollars a year comes from.
+
 **5 December.** Two models of places from before computers. [The Bay Model](/twins/bay-model/) is San Francisco Bay built in concrete with real tides, made in 1957 to test a plan to dam the bay, which it helped to end. ["My City"](/articles/my-city-pasadena-1916/) was a 1916 exhibit in Pasadena that asked residents to picture their city's future.
 
 **5 December.** New entry for the [Global Carbon Budget 2026](/articles/climate/global-carbon-budget-2026/), the yearly account of carbon dioxide emitted and where it went, with what it does and does not say about the land and ocean sinks.
