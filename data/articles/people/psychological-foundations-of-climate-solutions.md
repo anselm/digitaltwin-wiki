@@ -2,9 +2,9 @@
 about:
   label: The Psychological Foundations of Climate Solutions
   description: >-
-    An open-access book of 28 chapters on why people accept or resist climate
-    action. It is not about interfaces, but three chapters bear on how to put
-    a model in front of people.
+    An open-access book of 28 chapters on how people attend to, remember,
+    judge and decide about climate action: the person a model's output has
+    to reach. Three chapters are read here for what a builder can use.
   tags:
     - psychology
     - decision-making
@@ -35,6 +35,8 @@ open:
 relations:
   - predicate: about
     target: guides/put-it-in-front-of-its-users
+  - predicate: cites
+    target: articles/people/how-people-respond-to-what-a-model-shows
 provenance:
   origin: agent
   sources:
@@ -47,7 +49,7 @@ provenance:
 ---
 This is an edited book in which psychologists set out what is known about why people support or resist action on climate.[^1] It has 28 chapters in three parts: how one person perceives, feels and believes; how groups polarise, follow norms and hold identities; and how people decide and act together.[^1] A last chapter gives recommendations for practitioners.[^1] The imprint gives 2027 as the year of first publication, and the full text was online in December 2026.[^1]
 
-The book does not discuss interfaces, dashboards or maps. The words "simulation" and "interactive" appear a handful of times in 418 pages. It is listed here because anyone who shows a model to people is relying on the attention, memory and judgment the book describes. Three chapters were read for this entry.
+A model of a place can run millions of calculations, and its result still has to pass through one person's attention, memory and judgment before anything changes. This book is about that person. It says little about software: its evidence comes from messages, labels, images and choices. Three chapters were read for this entry, chosen for what they say to someone building a tool that people must be able to take in and use.
 
 ## Attention, perception and memory (chapter 1)
 
@@ -83,9 +85,9 @@ The concluding chapter condenses the volume. The points nearest to presentation 
 - Local measurements, such as air quality or energy use, make a distant problem near.
 - Values such as fairness and heritage should be built "into decision tools and evaluations".
 
-## What this suggests for a model's interface
+## What this suggests for a tool people use
 
-This section is our reading. The book draws none of these conclusions about software.
+This section is our reading of the three chapters.
 
 - Let people compare several whole scenarios at once, not toggle one lever against a baseline.
 - Ask what the user is trying to achieve before showing options, and show every option against each of those aims in a table, so none is silently ignored.
@@ -94,7 +96,7 @@ This section is our reading. The book draws none of these conclusions about soft
 - Pair a projection of harm with what can be done about it.
 - Expect two viewers to read the same curve differently, and test the display with people who disagree.
 
-None of this has been tested on model interfaces in the chapters read. The evidence is from messages, labels, images and choices, mostly about climate.
+The chapters read tested none of this on a model of a place. For studies that did put a map or a model in front of people and measured the result, see [How people respond to what a model shows them](/articles/people/how-people-respond-to-what-a-model-shows/). In one of them a map of residents' own flood risk lowered their concern.
 
 ## On this site
 

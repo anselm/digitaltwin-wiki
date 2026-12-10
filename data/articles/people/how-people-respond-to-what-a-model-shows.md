@@ -127,6 +127,8 @@ Describe a consequence in terms of an ordinary day. Commute delays moved people 
 
 Let people change the inputs where that is possible. The evidence for this is the weakest of the four, because the game studies had no comparison group, but they are the only studies here that recorded fear and hope increasing together.
 
+Lay the choice out before the options. This comes from a different source, a chapter by Joseph Árvai in [The Psychological Foundations of Climate Solutions](/articles/people/psychological-foundations-of-climate-solutions/): settle what people are trying to achieve, compare whole sets of actions side by side, and show each against every aim, because people judging options as wholes fix on one attribute and ignore the rest. The same book's first chapter covers how attention and memory shape what a viewer takes from a chart.
+
 The questionnaires are available to anyone who wants to measure this for their own work. Suldovsky and colleagues print their full survey, including the eleven eco-paralysis statements and the four contempt statements, in an appendix published under a Creative Commons Attribution licence.[^1] A builder can give the same statements to a test audience before and after a session and see which way the scores move.
 
 ## What is not known
