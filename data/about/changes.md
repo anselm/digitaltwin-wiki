@@ -18,6 +18,8 @@ A short record of how the site has changed, newest first. The full reasoning beh
 
 ## 2026
 
+**18 December.** [World3](/engines/agents-and-system-dynamics/world3/), the model behind The Limits to Growth, now has its own entry: four open versions that run today, one of which we ran, and three studies that compared its scenarios with what happened.
+
 **10 December.** [The Psychological Foundations of Climate Solutions](/articles/people/psychological-foundations-of-climate-solutions/), an open-access book on why people accept or resist climate action, read for what three of its chapters say to anyone designing how a model is shown to people.
 
 **8 December, later.** [InVEST](/engines/ecosystems-and-land/invest/) rewritten from its repository, its user guide and six studies that tested it against measurements, with mixed results. A [reading page on valuing ecosystems](/articles/ecology/valuing-ecosystems-reading/), free documents first. A preprint on [how Hamar villages in Ethiopia take their shape](/articles/people/vadavalli-hamar-settlement-organization/) from household choices.
