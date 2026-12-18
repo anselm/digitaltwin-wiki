@@ -36,7 +36,7 @@ evidence:
   code: 'yes: four repositories answered on 18 December 2026: cvanwynsberghe/pyworld3, TimSchell98/PyWorld3-03, worlddynamics/WorldDynamics.jl and bit-player/limits.'
   data: 'yes: the parameters and table functions ship with the code.'
   used: 'yes: by the original book, its 1992 and 2004 updates, and the comparisons with data listed in the entry.'
-  independent: 'partly: three later studies compared the model with world data. Two were read as abstracts and one by title only. Published critiques of the model were not found in a form that could be read, so none is cited.'
+  independent: 'yes: three later studies compared the model with world data, two read as abstracts and one by title only. Nordhaus''s 1992 critique was read directly. Three other critiques are cited by title.'
   checked: '2026-12-18'
 domains:
   - people
@@ -68,9 +68,17 @@ provenance:
       url: 'https://doi.org/10.1016/j.gloenvcha.2008.05.001'
     - title: 'pyworld3 on the Python Package Index'
       url: 'https://pypi.org/project/pyworld3/'
+    - title: 'Nordhaus (1992), Lethal Model 2: The Limits to Growth Revisited, with comments by Stavins and Weitzman. Brookings Papers on Economic Activity 1992(2)'
+      url: 'https://www.brookings.edu/wp-content/uploads/1992/06/1992b_bpea_nordhaus_stavins_weitzman.pdf'
+    - title: 'Nordhaus (1973), World Dynamics: Measurement Without Data. The Economic Journal 83(332), 1156'
+      url: 'https://doi.org/10.2307/2230846'
+    - title: 'Models of Doom (1973), Open Library record naming Christopher Freeman and Marie Jahoda'
+      url: 'https://openlibrary.org/works/OL16457235W'
+    - title: 'Castro (2012), Arguments on the Imminence of Global Collapse Are Premature when Based on Simulation Models. GAIA 21(4), 271-273'
+      url: 'https://doi.org/10.14512/gaia.21.4.9'
   created: '2026-12-18'
   reviewed: '2026-12-18'
-  reviewed_by: 'Claude. The four READMEs and licences were read, pyworld3 was installed and its standard run executed, and the Herrington and Nebel abstracts were read. Turner (2008) is cited by title; its abstract was not available. Neither the 1972 book nor the 1974 technical book was read. Anselm asked whether the model was on the site; before this it appeared only through the book.'
+  reviewed_by: 'Claude. The four READMEs and licences were read, pyworld3 was installed and its standard run executed, and the Herrington and Nebel abstracts were read. Turner (2008) is cited by title; its abstract was not available. Of Nordhaus (1992), the introduction and the sections on the model and its critiques were read, about a third of 59 pages; quotations restore word spacing lost in the scanned text. Nordhaus (1973), Models of Doom and Castro (2012) are cited by title only. Neither the 1972 book nor the 1974 technical book was read. Anselm asked whether the model was on the site; before this it appeared only through the book.'
   status: draft
 ---
 World3 is the computer model behind [The Limits to Growth](/media/the-limits-to-growth/), the 1972 report to the Club of Rome. It treats the whole world as one system and asks what happens when population and industry grow on a finite planet. It is fifty years old, small, fully published, and runs today on a laptop.
@@ -102,7 +110,22 @@ Three studies have set the model's scenarios against what happened.
 
 These comparisons have a limit their authors state: up to now the scenarios have run close together, so agreement with data so far does not tell them apart well.[^5]
 
-The model was strongly criticised from the start, mainly for how it treats technology, prices and the aggregation of the world into one region. We did not find those critiques in a form we could read, so none is cited here. That is a gap in this entry.
+## The critiques
+
+Economists rejected the model when it appeared. The fullest statement we could read is William Nordhaus's 1992 paper for the Brookings Institution, written when the authors published their first update. He found the update "virtually identical to the 1972 vintage" and listed four shortcomings of both.[^9]
+
+- **The equations were not estimated from data.** They "seem to have been invented de novo instead of building on existing scientific knowledge", with "no attempt" to estimate the behavioural equations statistically, though some were calibrated to data.[^9]
+- **Nothing can stand in for a scarce input.** There is "no substitution between abundant inputs and limited factors", such as land.[^9]
+- **Technology stops.** Both versions "rule out ongoing technological change", which he calls inconsistent with economic history.[^9]
+- **It is too complicated to understand.** The model's behaviour "was not fully understood (or even understandable) by anyone, either authors or critics".[^9]
+
+His central argument is that the collapse is built into those assumptions. He reproduces it with a small growth model, then reverses it by adding technological change of a quarter of one percent a year. On the report's test runs, which doubled resources or removed pollution limits and still ended in collapse, he writes that "dead rabbits are pulled out of the hat when nothing but dead bunnies have been put in".[^9]
+
+He also grants the other side two things. The model "was extremely carefully documented", unlike most. And "critics would have gone too far had they claimed that the postulated pessimistic scenario could not hold": the question "is ultimately an empirical matter", turning on how fast technology improves and how far one input can replace another.[^9] A price system "can signal absolute scarcity but cannot prevent it".[^9]
+
+Earlier critiques exist that we cite by title only, not having read them. Nordhaus's 1973 article "World Dynamics: Measurement Without Data" was about Forrester's earlier model, which World3 grew from.[^10] *Models of Doom* (1973) is a book-length critique whose library record names Christopher Freeman and Marie Jahoda.[^11] A 2012 article by Rui Castro argues that claims of imminent collapse "are premature when based on simulation models".[^12]
+
+The comparisons with data above and these critiques do not meet head on. The comparisons show the world has so far tracked the model's early decades. The critics' claim is about what happens next, when the model says limits bind and the critics say prices and invention respond.
 
 ## What it is good for
 
