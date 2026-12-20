@@ -54,9 +54,11 @@ provenance:
         https://esto.nasa.gov/nasa-agricultural-digital-twin-will-help-farmers-improve-crop-yield-forecasts/
     - title: 'About NASA''s Earth Science Technology Office'
       url: 'https://esto.nasa.gov/about-esto/'
+    - title: 'Le Moigne and others, Technology for Earth System Digital Twins (presentation, NASA Technical Reports Server 20240013631)'
+      url: 'https://ntrs.nasa.gov/citations/20240013631'
   created: '2026-10-21'
   reviewed: '2026-10-21'
-  reviewed_by: 'Claude, from the sources listed'
+  reviewed_by: 'Claude, from the sources listed. The 2024 presentation was added on 20 December 2026 from its catalogue record; a research agent read the slides.'
   status: draft
 
 ---
@@ -73,3 +75,7 @@ NASA announced the AIST-21 selections on 4 May 2022: ESTO evaluated 65 proposals
 - DTAS, a prototype twin of air-sea interactions (Alison Gray, University of Washington), focuses on the Gulf Stream. It proposes a hybrid physics and machine-learning model, trained against estimates of air-sea exchange computed from measurements by Saildrones, autonomous ocean platforms.[^5]
 
 ESTO's March 2025 article on the agricultural twin reports its framework complete and the team exploring case studies, giving the example of simulating how a corn variety in Iowa would fare in a drought.[^6] The team hopes to share the work through a web portal. The article credits ESTO's Information Systems Technology program with the funding.[^6] A further 13 AMT projects were selected under the 2023 AIST solicitation, and their award list is marked "Updates Pending."[^3,4] AIST co-organized an ESDT workshop with Earth Science Information Partners (ESIP) on 26 to 28 October 2022, and held a workshop on standards for interoperable twins on 18 September 2023.[^1]
+
+## The programme in its own words, 2024
+
+Jacqueline Le Moigne and five colleagues presented "Technology for Earth System Digital Twins" at the third Destination Earth User eXchange in Darmstadt in October 2024.[^8] It is a set of slides, not a paper. Its summary defines these twins as "information systems for understanding, forecasting, and conjecturing the complex interconnections among Earth systems", and says the programme "is now designing and developing" them.[^8] The talk covers the technical and architectural problems still to be solved to build one end to end. It is a statement of work in progress by the people funding it, and should be read as that. The European programme it was presented to is [Destination Earth](/twins/destination-earth/).

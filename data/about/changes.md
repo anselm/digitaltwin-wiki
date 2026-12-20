@@ -18,6 +18,8 @@ A short record of how the site has changed, newest first. The full reasoning beh
 
 ## 2026
 
+**20 December.** A long list from an AI search engine, checked item by item. By a rough count, about a third was not what the summary said. Kept: [Willamette Water 2100](/twins/willamette-water-2100/), a model of an Oregon river basin with water law in its code, and [Envision](/engines/land-use-and-housing/envision/), the framework under it; [Atlantis](/engines/wildlife-and-oceans/atlantis/) for marine ecosystems; a [Yellow River Basin model](/engines/agents-and-system-dynamics/chans-sd-yrb/); [Systems Change Lab](/data-sources/climate/systems-change-lab/), which tracks world progress against targets; the 1999 book [Bioregional Assessments](/media/bioregional-assessments/); three meetings ([DTRUE](/events/dtrue-2026/), [iEMSs](/events/iemss-2026/), [SEAtwins](/events/seatwins-symposium-2026/)). And a page on [participatory twins](/articles/people/participatory-twins-built-and-tested/): which have been built, which are plans, and what is known about whether they work.
+
 **18 December.** [World3](/engines/agents-and-system-dynamics/world3/), the model behind The Limits to Growth, now has its own entry: four open versions that run today, one of which we ran, and three studies that compared its scenarios with what happened.
 
 **10 December.** [The Psychological Foundations of Climate Solutions](/articles/people/psychological-foundations-of-climate-solutions/), an open-access book on why people accept or resist climate action, read for what three of its chapters say to anyone designing how a model is shown to people.
